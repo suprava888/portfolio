@@ -1,3 +1,6 @@
+# Python chatbot backend (hosted separately)
+chatbot_backend/
+
 # Node
 node_modules/
 npm-debug.log*
